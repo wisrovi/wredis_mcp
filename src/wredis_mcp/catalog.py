@@ -278,6 +278,15 @@ class PatternsCatalog:
                 "origin": "Official",
             },
             {
+                "name": "forensic_audit_stream",
+                "manager": "record_forensic_entry",
+                "namespace": "wredis.forensic",
+                "module": "wredis.forensic",
+                "description": "Stream-based audit trail (_forensic_audit_log) for tracking key-space mutations (INSERT, UPDATE, DELETE)",
+                "category": "Audit & Security",
+                "origin": "Official",
+            },
+            {
                 "name": "exception_handling",
                 "manager": "WRedisError",
                 "namespace": "wredis.exceptions",
